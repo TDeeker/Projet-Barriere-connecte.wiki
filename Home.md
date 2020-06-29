@@ -3,8 +3,6 @@
 ## Contacts ##
 ### Michaël Grévin ###
 Numéricien de la Communauté de Communes Sud-Avesnois
-06.48.82.50.37
-m.grevin@cc-sudavesnois.fr
 
 ### Lituus ###
 
