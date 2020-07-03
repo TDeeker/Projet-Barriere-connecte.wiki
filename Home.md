@@ -7,12 +7,12 @@ Numéricien de la Communauté de Communes Sud-Avesnois
 ### Benjamin MESTDAGH ###
 agriculteur laitiere
 
-##materiel##
-###Heat Box###
-###AllFlex###
+## materiel ##
+### Heat Box ###
+### AllFlex ###
 https://www.allflex.global/fr/product/select-ultra/?lang=fr
-###RotoFlow###
-###Boumatic###
+### RotoFlow ###
+### Boumatic ###
 
 ## Liens ##
 http://clg-de-la-foret-trainou.tice.ac-orleans-tours.fr/eva/spip.php?article1425
